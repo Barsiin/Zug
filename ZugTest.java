@@ -8,7 +8,7 @@ public class ZugTest
 @Test
 public void test_setBezeichnung()
 {
-Zug railjet;
+    Zug railjet;
 
     railjet = new Zug("Railjet", 10, true);
     assertEquals("Railjet", railjet.getBezeichnung());

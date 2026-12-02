@@ -173,6 +173,40 @@ public int maxWagen()
     return max;
 }
 
+public String maxWagen2()
+{
+    String maxName;
+    int max;
+    
+    max=-999;
+    maxName = null;
+    if(zug0 != null)
+    {
+        if(zug0.getWagen()> max)
+        {
+            max = zug0.getWagen();
+            maxName = zug0.getBezeichnung();
+        }
+    }
+    if(zug1 != null)
+    {
+        if(zug1.getWagen()> max )
+        {
+          max = zug1.getWagen();
+          maxName = zug1.getBezeichnung();
+        }
+    }
+    if(zug2 != null)
+    {
+        if(zug2.getWagen()> max )
+        {
+          max = zug2.getWagen();
+          maxName = zug2.getBezeichnung();
+        }
+    }
+    return maxName;
+}
+
 public int maxWagenOhneKlimaanlage()
 {
     int max;
